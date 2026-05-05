@@ -1,0 +1,21 @@
+{
+  "name": "timebox",
+  "version": "1.0.0",
+  "description": "TimeBox - 马斯克时间盒管理系统",
+  "main": "index.js",
+  "scripts": {
+    "build": "mkdir -p public && cp index.html public/ && cp mobile.html public/ && cp manifest.json public/ && cp service-worker.js public/",
+    "ios:add": "npx cap add ios",
+    "ios:sync": "npx cap sync ios",
+    "ios:open": "npx cap open ios"
+  },
+  "keywords": ["timebox", "productivity"],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@capacitor/android": "^6.0.0",
+    "@capacitor/cli": "^6.0.0",
+    "@capacitor/core": "^6.0.0",
+    "@capacitor/ios": "^6.0.0"
+  }
+}
